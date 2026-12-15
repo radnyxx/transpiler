@@ -1,0 +1,13 @@
+# Binaries
+c2go
+*.exe
+*.out
+
+# Test / temp artifacts
+coverage.out
+*.zip
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
