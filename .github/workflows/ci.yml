@@ -23,4 +23,4 @@ jobs:
         run: go test -v -race ./...
 
       - name: Build
-        run: go build -o c2go ./cmd/c2go
+        run: go build -o c2go .
