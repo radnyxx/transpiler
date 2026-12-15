@@ -21,6 +21,3 @@ jobs:
 
       - name: Test
         run: go test -v -race ./...
-
-      - name: Build
-        run: go build -o c2go .
